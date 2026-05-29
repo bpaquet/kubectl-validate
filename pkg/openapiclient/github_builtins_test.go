@@ -3,7 +3,7 @@ package openapiclient_test
 import (
 	"testing"
 
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient"
 )
 
 func TestGitHubBuiltins(t *testing.T) {

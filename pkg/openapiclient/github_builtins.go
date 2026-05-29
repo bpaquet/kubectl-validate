@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"k8s.io/client-go/openapi"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient/groupversion"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient/groupversion"
 )
 
 // client which sources openapi definitions from GitHub

@@ -11,8 +11,8 @@ import (
 	jsonpatch "github.com/evanphx/json-patch"
 	"k8s.io/apimachinery/pkg/runtime/schema"
 	"k8s.io/kube-openapi/pkg/spec3"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient"
-	"sigs.k8s.io/kubectl-validate/pkg/validator"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient"
+	"github.com/bpaquet/kubectl-validate/pkg/validator"
 )
 
 // Downloads builtin schemas from GitHub and saves them to disk for embedding

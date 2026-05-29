@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"k8s.io/apimachinery/pkg/util/version"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient"
 )
 
 var LinkedK8sVersion *version.Version = func() *version.Version {

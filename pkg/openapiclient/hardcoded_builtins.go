@@ -7,10 +7,10 @@ import (
 	"strings"
 
 	"k8s.io/client-go/openapi"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient/groupversion"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient/groupversion"
 )
 
-//go:generate go run sigs.k8s.io/kubectl-validate/cmd/download-builtin-schemas builtins
+//go:generate go run github.com/bpaquet/kubectl-validate/cmd/download-builtin-schemas builtins
 
 //go:embed builtins
 var hardcodedBuiltins embed.FS

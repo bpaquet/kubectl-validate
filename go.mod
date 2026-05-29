@@ -1,4 +1,4 @@
-module sigs.k8s.io/kubectl-validate
+module github.com/bpaquet/kubectl-validate
 
 go 1.25.0
 

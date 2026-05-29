@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"sigs.k8s.io/kubectl-validate/pkg/cmd"
+	"github.com/bpaquet/kubectl-validate/pkg/cmd"
 )
 
 func main() {

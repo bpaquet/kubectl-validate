@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"k8s.io/apimachinery/pkg/util/sets"
 	"k8s.io/client-go/openapi"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient/groupversion"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient/groupversion"
 )
 
 func TestNewLocalCRDFiles(t *testing.T) {

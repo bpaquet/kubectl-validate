@@ -6,7 +6,7 @@ import (
 	"path"
 
 	"k8s.io/client-go/openapi"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient/groupversion"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient/groupversion"
 )
 
 //go:embed patches

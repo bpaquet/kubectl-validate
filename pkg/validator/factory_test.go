@@ -9,7 +9,7 @@ import (
 	"k8s.io/apimachinery/pkg/apis/meta/v1/unstructured"
 	"k8s.io/apimachinery/pkg/runtime"
 	"k8s.io/client-go/openapi"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient"
 	"sigs.k8s.io/yaml"
 )
 

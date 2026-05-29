@@ -15,8 +15,8 @@ import (
 	"k8s.io/client-go/openapi"
 	"k8s.io/kube-openapi/pkg/spec3"
 	"k8s.io/kube-openapi/pkg/validation/spec"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient/groupversion"
-	"sigs.k8s.io/kubectl-validate/pkg/utils"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient/groupversion"
+	"github.com/bpaquet/kubectl-validate/pkg/utils"
 )
 
 //go:embed local_crds_metadata.json

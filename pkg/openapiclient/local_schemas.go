@@ -8,8 +8,8 @@ import (
 	"strings"
 
 	"k8s.io/client-go/openapi"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient/groupversion"
-	"sigs.k8s.io/kubectl-validate/pkg/utils"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient/groupversion"
+	"github.com/bpaquet/kubectl-validate/pkg/utils"
 )
 
 // client which provides openapi read from files on disk

@@ -22,9 +22,9 @@ import (
 	"k8s.io/apiserver/pkg/registry/rest"
 	"k8s.io/client-go/openapi"
 	"k8s.io/client-go/tools/clientcmd"
-	"sigs.k8s.io/kubectl-validate/pkg/openapiclient"
-	"sigs.k8s.io/kubectl-validate/pkg/utils"
-	"sigs.k8s.io/kubectl-validate/pkg/validator"
+	"github.com/bpaquet/kubectl-validate/pkg/openapiclient"
+	"github.com/bpaquet/kubectl-validate/pkg/utils"
+	"github.com/bpaquet/kubectl-validate/pkg/validator"
 
 	yamlv2 "sigs.k8s.io/yaml/goyaml.v2"
 )
